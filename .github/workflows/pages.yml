@@ -1,0 +1,41 @@
+name: Deploy opening video assets
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Assemble full-size original voice MP4 and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp -a index.html manifest.json README.md .nojekyll opening _site/
+          cat opening/v2/_parts/president.mp4.part00 opening/v2/_parts/president.mp4.part01 opening/v2/_parts/president.mp4.part02 > _site/opening/v2/president.mp4
+          printf '%s  %s\n' 'b5d1d7ed2546602a0a3dbc91a02af155be28cffab9c3caaa1b78987295a8d8b5' '_site/opening/v2/president.mp4' '8b0b44ee56c330a397cf53cc7bfbab2ca41ffd94019e1304a2391772ad06e069' '_site/opening/v2/classroom.mp4' | sha256sum -c -
+          rm -f _site/opening/v2/_parts/president.mp4.part00 _site/opening/v2/_parts/president.mp4.part01 _site/opening/v2/_parts/president.mp4.part02
+          rmdir _site/opening/v2/_parts
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

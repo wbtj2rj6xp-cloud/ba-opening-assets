@@ -148,5 +148,41 @@
       "codec": "h264",
       "faststart": true
     }
+  },
+  "voiced": {
+    "president": {
+      "url": "opening/v2/president.mp4",
+      "width": 1920,
+      "height": 800,
+      "fps": 30,
+      "duration": 194.6,
+      "bytes": 28636030,
+      "sha256": "b5d1d7ed2546602a0a3dbc91a02af155be28cffab9c3caaa1b78987295a8d8b5",
+      "audio": "Chinese original",
+      "subtitle": "opening/v2/president.vtt"
+    },
+    "classroom": {
+      "url": "opening/v2/classroom.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration": 112.7,
+      "bytes": 12246528,
+      "sha256": "8b0b44ee56c330a397cf53cc7bfbab2ca41ffd94019e1304a2391772ad06e069",
+      "audio": "Chinese original",
+      "subtitle": "opening/v2/classroom.vtt",
+      "chapters": [
+        {
+          "start": 0,
+          "end": 41.2,
+          "pause_after": true
+        },
+        {
+          "start": 41.2,
+          "end": 112.7,
+          "pause_after": false
+        }
+      ]
+    }
   }
 }
