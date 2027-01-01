@@ -1,0 +1,152 @@
+{
+  "version": "opening-v1",
+  "cdn_primary": "https://wbtj2rj6xp-cloud.github.io/ba-opening-assets/",
+  "cdn_backup": null,
+  "source_note": "非官方同人项目。现有静音剪辑保留原画幅及原帧率。",
+  "clips": {
+    "intro": {
+      "path": "opening/v1/intro.mp4",
+      "width": 1920,
+      "height": 800,
+      "fps": 30,
+      "duration_ms": 9230,
+      "bytes": 5050051,
+      "sha256": "8ac9381bf339cecff2662c2a6708d6c7f96ca390acb68fbd5b72a47692856fc0",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "memory0": {
+      "path": "opening/v1/memory0.mp4",
+      "width": 1920,
+      "height": 888,
+      "fps": 30,
+      "duration_ms": 3800,
+      "bytes": 2742789,
+      "sha256": "bbce1a1edf7715e2fd4c076793dcb1e2568a056f2a031c3db94cbf73bb0d6971",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "memory1": {
+      "path": "opening/v1/memory1.mp4",
+      "width": 1920,
+      "height": 888,
+      "fps": 30,
+      "duration_ms": 4200,
+      "bytes": 1833916,
+      "sha256": "941aa3e16d1ec4e4073a56e4f670868e13671490762e7c31a6b5f21dbc076590",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "tablet": {
+      "path": "opening/v1/tablet.mp4",
+      "width": 1920,
+      "height": 888,
+      "fps": 30,
+      "duration_ms": 3100,
+      "bytes": 331009,
+      "sha256": "8453f41cceb62a09a9f3f19a1c07eb918d9e26eb37d221cd8ca32ab0571e69ba",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "arrival": {
+      "path": "opening/v1/arrival.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration_ms": 2800,
+      "bytes": 1739642,
+      "sha256": "c788c9926e615dbc282e80f80fe965598597fa2ffdc854cecefe0107eef7695b",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "wake": {
+      "path": "opening/v1/wake.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration_ms": 5830,
+      "bytes": 1728170,
+      "sha256": "4f42481c565038421772b20e3a1c59db1fb204774b0788e3803fc6b361b4d9d1",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "greet": {
+      "path": "opening/v1/greet.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration_ms": 3000,
+      "bytes": 679260,
+      "sha256": "a63c83efcd23d9a20ba1bf8c26bd28e484ca7378e338be793b5732ad5277d81c",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "talk": {
+      "path": "opening/v1/talk.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration_ms": 4000,
+      "bytes": 792138,
+      "sha256": "29372e4aa44c1c81a5b42d47a63a411db744df25a243fa445933be0ea8569102",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "concern": {
+      "path": "opening/v1/concern.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration_ms": 3200,
+      "bytes": 613688,
+      "sha256": "f819e3ad693029aea1c83d9979e64c59c907ac672734033315afaf377fc7d12a",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "reach": {
+      "path": "opening/v1/reach.mp4",
+      "width": 1728,
+      "height": 1080,
+      "fps": 30,
+      "duration_ms": 2400,
+      "bytes": 1042849,
+      "sha256": "67ffe7950c1c5217a8730ba5eeb6b535a09f10f9a856c9d29d15d053f69651e8",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "auth": {
+      "path": "opening/v1/auth.mp4",
+      "width": 1728,
+      "height": 1080,
+      "fps": 30,
+      "duration_ms": 2400,
+      "bytes": 1302193,
+      "sha256": "67321483d5e8ccef43b2ae3ce8f468700091f1d4a827a12a32872d55ae98173c",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    },
+    "welcome": {
+      "path": "opening/v1/welcome.mp4",
+      "width": 1728,
+      "height": 790,
+      "fps": 30,
+      "duration_ms": 3400,
+      "bytes": 723484,
+      "sha256": "cce93fd0eb37667e89e3916aedc759b8925095faff8be4843725c317a7897d05",
+      "audio": false,
+      "codec": "h264",
+      "faststart": true
+    }
+  }
+}
